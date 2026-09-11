@@ -4,9 +4,6 @@ module.exports = (sequelize, Sequelize) => {
             type: Sequelize.STRING,
             allowNull: false
         },
-        nit: {
-            type: Sequelize.STRING
-        },
         direccion: {
             type: Sequelize.STRING
         },

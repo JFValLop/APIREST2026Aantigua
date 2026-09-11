@@ -12,7 +12,6 @@ exports.create = (req, res) => {
 
     const proveedor = {
         nombre: req.body.nombre,
-        nit: req.body.nit,
         direccion: req.body.direccion,
         correo: req.body.correo,
         telefono: req.body.telefono,
